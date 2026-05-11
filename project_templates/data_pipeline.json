@@ -1,0 +1,17 @@
+{
+  "template": "data_pipeline",
+  "architecture": "Airflow / DVC / Spark Pipeline",
+  "graph_engine": "graphify",
+  "docs_dir": "docs/",
+  "graph_dir": ".graphify/",
+  "test_dir": "tests/",
+  "test_command": "pytest -q",
+  "lint_command": "ruff check .",
+  "type_check_command": "mypy .",
+  "forbidden_modules": [".venv", "data", "logs"],
+  "max_parallel_agents": 3,
+  "deploy_targets": ["Airflow 部署", "K8s CronJob"],
+  "manual_deploy": true,
+  "common_bug_areas": ["数据 schema", "调度依赖", "幂等性"],
+  "common_feature_areas": ["新 DAG", "新数据源", "新清洗规则"]
+}

@@ -1,0 +1,17 @@
+{
+  "template": "web_fullstack",
+  "architecture": "Frontend(Vite/Next) + Backend(Node/Python) + DB",
+  "graph_engine": "graphify",
+  "docs_dir": "docs/",
+  "graph_dir": ".graphify/",
+  "test_dir": "tests/",
+  "test_command": "npm test",
+  "lint_command": "npm run lint",
+  "type_check_command": "npm run typecheck",
+  "forbidden_modules": ["node_modules", "dist", ".next", "build"],
+  "max_parallel_agents": 3,
+  "deploy_targets": ["vercel", "edge function", "docker"],
+  "manual_deploy": true,
+  "common_bug_areas": ["state management", "router", "API client", "build config"],
+  "common_feature_areas": ["pages", "api routes", "components", "hooks"]
+}

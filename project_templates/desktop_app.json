@@ -1,0 +1,17 @@
+{
+  "template": "desktop_app",
+  "architecture": "Electron / Tauri / Qt 桌面应用",
+  "graph_engine": "graphify",
+  "docs_dir": "docs/",
+  "graph_dir": ".graphify/",
+  "test_dir": "tests/",
+  "test_command": "npm test",
+  "lint_command": "npm run lint",
+  "type_check_command": "tsc --noEmit",
+  "forbidden_modules": ["node_modules", "dist", "release", "out"],
+  "max_parallel_agents": 3,
+  "deploy_targets": ["electron-builder", "exe 打包", "dmg 打包"],
+  "manual_deploy": true,
+  "common_bug_areas": ["IPC 通信", "窗口生命周期", "原生模块", "渲染进程"],
+  "common_feature_areas": ["主进程命令", "渲染界面", "原生集成"]
+}

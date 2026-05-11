@@ -1,0 +1,17 @@
+{
+  "template": "game_engine",
+  "architecture": "Unity / Unreal / 自研引擎",
+  "graph_engine": "graphify",
+  "docs_dir": "Docs/",
+  "graph_dir": ".graphify/",
+  "test_dir": "Tests/",
+  "test_command": "Unity test runner",
+  "lint_command": "",
+  "type_check_command": "",
+  "forbidden_modules": ["Library", "Temp", "obj", "bin"],
+  "max_parallel_agents": 2,
+  "deploy_targets": ["Steam", "App Store", "APK 打包"],
+  "manual_deploy": true,
+  "common_bug_areas": ["渲染管线", "物理", "动画状态机", "内存泄漏"],
+  "common_feature_areas": ["关卡", "技能", "UI", "网络同步"]
+}

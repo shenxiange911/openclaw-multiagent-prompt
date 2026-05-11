@@ -1,0 +1,17 @@
+{
+  "template": "unknown",
+  "architecture": "未知,需 T0 阶段扫描",
+  "graph_engine": "graphify",
+  "docs_dir": "docs/",
+  "graph_dir": ".graphify/",
+  "test_dir": "tests/",
+  "test_command": "",
+  "lint_command": "",
+  "type_check_command": "",
+  "forbidden_modules": [".git", "node_modules", ".venv"],
+  "max_parallel_agents": 2,
+  "deploy_targets": [],
+  "manual_deploy": true,
+  "common_bug_areas": [],
+  "common_feature_areas": []
+}

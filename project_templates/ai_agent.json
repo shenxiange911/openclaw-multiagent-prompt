@@ -1,0 +1,17 @@
+{
+  "template": "ai_agent",
+  "architecture": "LLM + Tools + Memory + Orchestrator",
+  "graph_engine": "graphify",
+  "docs_dir": "docs/",
+  "graph_dir": ".graphify/",
+  "test_dir": "tests/",
+  "test_command": "pytest -q",
+  "lint_command": "ruff check .",
+  "type_check_command": "mypy .",
+  "forbidden_modules": [".venv", "__pycache__", "dist"],
+  "max_parallel_agents": 3,
+  "deploy_targets": ["docker", "k8s", "edge function"],
+  "manual_deploy": true,
+  "common_bug_areas": ["prompt 模板", "tool schema", "memory 持久化", "并发"],
+  "common_feature_areas": ["新增 tool", "新增 agent", "新增 memory backend"]
+}

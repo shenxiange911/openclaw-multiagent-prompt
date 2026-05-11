@@ -1,0 +1,17 @@
+{
+  "template": "embedded_iot",
+  "architecture": "MCU + RTOS + Driver + Protocol",
+  "graph_engine": "graphify",
+  "docs_dir": "docs/",
+  "graph_dir": ".graphify/",
+  "test_dir": "test/",
+  "test_command": "platformio test",
+  "lint_command": "cppcheck .",
+  "type_check_command": "",
+  "forbidden_modules": [".pio", "build"],
+  "max_parallel_agents": 2,
+  "deploy_targets": ["OTA", "烧录器烧录"],
+  "manual_deploy": true,
+  "common_bug_areas": ["中断", "内存对齐", "外设驱动", "电源管理"],
+  "common_feature_areas": ["新协议", "新传感器", "新命令"]
+}
